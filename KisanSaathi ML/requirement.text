@@ -1,0 +1,1 @@
+to start the api server : py -m uvicorn app:app --reload
